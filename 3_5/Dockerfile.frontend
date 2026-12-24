@@ -4,7 +4,7 @@ WORKDIR /usr/src/app
 
 COPY code/example-frontend .
 
-ENV REACT_APP_BACKEND_URL=http://localhost:8080/api
+ENV REACT_APP_BACKEND_URL=http://localhost:8080
 
 RUN npm install && npm run build && npm install -g serve
 
