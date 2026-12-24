@@ -17,7 +17,7 @@ fi
 GITHUB_REPO=$1
 DOCKER_IMAGE=$2
 TEMP_DIR=$(mktemp -d)
-GITHUB_URL="https://github.com/zhanshuak/exercises-security-and-optimization"
+GITHUB_URL="https://github.com/"
 
 trap cleanup EXIT
 
