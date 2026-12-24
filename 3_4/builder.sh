@@ -1,6 +1,3 @@
-cd ~/exercises-security-and-optimization/3_4
-
-cat << 'EOF' > builder.sh
 #!/bin/sh
 set -e
 
@@ -20,7 +17,7 @@ fi
 GITHUB_REPO=$1
 DOCKER_IMAGE=$2
 TEMP_DIR=$(mktemp -d)
-GITHUB_URL="https://github.com"
+GITHUB_URL="https://github.com/"
 
 trap cleanup EXIT
 
@@ -31,6 +28,3 @@ cd "$TEMP_DIR"
 
 docker build -t "$DOCKER_IMAGE" .
 docker push "$DOCKER_IMAGE"
-EOF
-
-chmod +x builder.sh
