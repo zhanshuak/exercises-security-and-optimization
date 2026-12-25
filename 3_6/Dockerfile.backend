@@ -1,4 +1,4 @@
-FROM golang:1.21
+FROM golang:1.24
 
 WORKDIR /usr/src/app
 
@@ -9,6 +9,7 @@ ENV REQUEST_ORIGIN=http://localhost:5000
 
 RUN go build && \
     useradd -m appuser && \
+    rm -rf cache common controller go.mod go.sum pgconnection router && \
     chown -R appuser /usr/src/app
 
 USER appuser
